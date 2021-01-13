@@ -7,8 +7,8 @@
 |[5](https://github.com/KattyOG/Database/wiki/5.-Теория-проектирования-реляционных-баз-данных.-Нормальные-формы)|Теория проектирования реляционных баз данных. Нормальные формы(Дима И)|
 |[6](https://github.com/KattyOG/Database/wiki/6.-Инструкции-управления-потоком)|Инструкции управления потоком(Дима И)|
 |[7](https://github.com/KattyOG/Database/wiki/07.-%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0-SQL) |Системы типов данных языка SQL|
-|[8](https://github.com/KattyOG/Database/wiki/8.-Скалярные-выражения)|Скалярные выражения(Дима А)|
-|[9](https://github.com/KattyOG/Database/wiki/9.-Приведение-и-преобразование-типов-данных)|Приведение и преобразование типов данных(Дима А)|
+|[8](https://github.com/KattyOG/Database/wiki/8.-Скалярные-выражения)|Скалярные выражения|
+|[9](https://github.com/KattyOG/Database/wiki/9.-Приведение-и-преобразование-типов-данных)|Приведение и преобразование типов данных|
 |[10](https://github.com/KattyOG/Database/wiki/10.-%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B8%D1%81%D0%BA)|Условие поиск|
 |[11](https://github.com/KattyOG/Database/wiki/11.-Сценарии-и-пакеты)|Сценарии и пакеты(Вася)|
 |[12](https://github.com/KattyOG/Database/wiki/12.-Массовый-импорт-и-экспорт-данных)|Массовый импорт и экспорт данных(Макс)|
