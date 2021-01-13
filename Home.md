@@ -12,7 +12,7 @@
 |[10](https://github.com/KattyOG/Database/wiki/10.-%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B8%D1%81%D0%BA)|Условие поиск|
 |[11](https://github.com/KattyOG/Database/wiki/11.-Сценарии-и-пакеты)|Сценарии и пакеты(Вася)|
 |[12](https://github.com/KattyOG/Database/wiki/12.-Массовый-импорт-и-экспорт-данных)|Массовый импорт и экспорт данных(Макс)|
-|[13](https://github.com/KattyOG/Database/wiki/13.-%D0%9F%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F,-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8,-%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BC%D1%8B%D0%B5-%D1%82%D1%80%D0%B8%D0%B3%D0%B3%D0%B5%D1%80%D1%8B(DDL,DML),-%D0%BA%D1%83%D1%80%D1%81%D0%BE%D1%80%D1%8B)|Представления, функции, хранимые триггеры(DDL,DML), курсоры(Катя)|
+|[13](https://github.com/KattyOG/Database/wiki/13.-%D0%9F%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F,-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8,-%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BC%D1%8B%D0%B5-%D1%82%D1%80%D0%B8%D0%B3%D0%B3%D0%B5%D1%80%D1%8B(DDL,DML),-%D0%BA%D1%83%D1%80%D1%81%D0%BE%D1%80%D1%8B)|Представления, функции, хранимые триггеры(DDL,DML), курсоры|
 |[14](https://github.com/KattyOG/Database/wiki/14.-Метаданные-и-доступ-к-ним.)|Метаданные и доступ к ним(Вася)|
 |[15](https://github.com/KattyOG/Database/wiki/15.-Методы-физического-хранения-данных-на-диске.)|Методы физического хранения данных на диске(Макс)|
 |[16](https://github.com/KattyOG/Database/wiki/16.--%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%D1%8B)| Индексы|
